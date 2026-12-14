@@ -3,3 +3,9 @@ numpy
 matplotlib
 seaborn
 jupyter
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+jupyter
